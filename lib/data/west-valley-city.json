@@ -95,25 +95,6 @@
     "lastUpdated": "2026-01-18"
   },
   {
-    "id": "fa-179431",
-    "name": "Maverik Center (In the overflow parking lot)",
-    "category": "Food",
-    "description": "Mobile pantry distribution location at Maverik Center overflow parking lot",
-    "address": "3100 S 2050 W",
-    "city": "West Valley City",
-    "state": "UT",
-    "zip": "84119",
-    "phone": "",
-    "hours": "",
-    "lat": 40.7039364,
-    "lng": -111.9455338,
-    "tags": [
-      "mobile pantry",
-      "walk-in"
-    ],
-    "lastUpdated": "2026-04-21"
-  },
-  {
     "id": "fa-172384",
     "name": "Comunidades Unidas - West Valley City",
     "category": "Food",
@@ -128,6 +109,25 @@
     "lng": -111.9399689,
     "tags": [
       "food pantry",
+      "walk-in"
+    ],
+    "lastUpdated": "2026-04-21"
+  },
+  {
+    "id": "fa-179431",
+    "name": "Maverik Center (In the overflow parking lot)",
+    "category": "Food",
+    "description": "Mobile pantry distribution location at Maverik Center overflow parking lot",
+    "address": "3100 S 2050 W",
+    "city": "West Valley City",
+    "state": "UT",
+    "zip": "84119",
+    "phone": "",
+    "hours": "",
+    "lat": 40.7039364,
+    "lng": -111.9455338,
+    "tags": [
+      "mobile pantry",
       "walk-in"
     ],
     "lastUpdated": "2026-04-21"

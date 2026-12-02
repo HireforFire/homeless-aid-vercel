@@ -114,6 +114,25 @@
     "lastUpdated": "2026-04-23"
   },
   {
+    "id": "fa-201663",
+    "name": "St Paul's United Methodist Church",
+    "category": "Food",
+    "description": "Food distribution location at St Paul's United Methodist Church",
+    "address": "1625 N Lincoln St",
+    "city": "Stockton",
+    "state": "CA",
+    "zip": "95204",
+    "phone": "",
+    "hours": "",
+    "lat": 37.967357299999996,
+    "lng": -121.3026668,
+    "tags": [
+      "food pantry",
+      "walk-in"
+    ],
+    "lastUpdated": "2026-04-21"
+  },
+  {
     "id": "fa-179297",
     "name": "First Presbyterian Church",
     "category": "Food",
@@ -164,25 +183,6 @@
     "hours": "",
     "lat": 37.9637803,
     "lng": -121.2924531,
-    "tags": [
-      "food pantry",
-      "walk-in"
-    ],
-    "lastUpdated": "2026-04-21"
-  },
-  {
-    "id": "fa-201663",
-    "name": "St Paul's United Methodist Church",
-    "category": "Food",
-    "description": "Food distribution location at St Paul's United Methodist Church",
-    "address": "1625 N Lincoln St",
-    "city": "Stockton",
-    "state": "CA",
-    "zip": "95204",
-    "phone": "",
-    "hours": "",
-    "lat": 37.967357299999996,
-    "lng": -121.3026668,
     "tags": [
       "food pantry",
       "walk-in"

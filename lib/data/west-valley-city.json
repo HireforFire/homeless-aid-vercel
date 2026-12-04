@@ -95,25 +95,6 @@
     "lastUpdated": "2026-01-18"
   },
   {
-    "id": "fa-172384",
-    "name": "Comunidades Unidas - West Valley City",
-    "category": "Food",
-    "description": "Food assistance distribution location",
-    "address": "1750 Research Way",
-    "city": "West Valley City",
-    "state": "UT",
-    "zip": "84119",
-    "phone": "(385) 415-9785",
-    "hours": "",
-    "lat": 40.7113899,
-    "lng": -111.9399689,
-    "tags": [
-      "food pantry",
-      "walk-in"
-    ],
-    "lastUpdated": "2026-04-21"
-  },
-  {
     "id": "fa-179431",
     "name": "Maverik Center (In the overflow parking lot)",
     "category": "Food",
@@ -128,6 +109,25 @@
     "lng": -111.9455338,
     "tags": [
       "mobile pantry",
+      "walk-in"
+    ],
+    "lastUpdated": "2026-04-21"
+  },
+  {
+    "id": "fa-172384",
+    "name": "Comunidades Unidas - West Valley City",
+    "category": "Food",
+    "description": "Food assistance distribution location",
+    "address": "1750 Research Way",
+    "city": "West Valley City",
+    "state": "UT",
+    "zip": "84119",
+    "phone": "(385) 415-9785",
+    "hours": "",
+    "lat": 40.7113899,
+    "lng": -111.9399689,
+    "tags": [
+      "food pantry",
       "walk-in"
     ],
     "lastUpdated": "2026-04-21"

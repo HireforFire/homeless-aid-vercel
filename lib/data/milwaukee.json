@@ -209,18 +209,18 @@
     "lastUpdated": "2026-04-23"
   },
   {
-    "id": "fa-222402",
-    "name": "Friedens Community Ministries",
+    "id": "fa-225990",
+    "name": "Milwaukee Community Crossroads",
     "category": "Food",
     "description": "Free food pantry providing food assistance. Open to all.",
-    "address": "1220 West Vliet Street",
+    "address": "807 S 14th St",
     "city": "Milwaukee",
     "state": "WI",
-    "zip": "53205",
-    "phone": "(414) 289-6030",
+    "zip": "53204",
+    "phone": "(414) 902-5391",
     "hours": "",
-    "lat": 43.0488243,
-    "lng": -87.927887,
+    "lat": 43.023016249104,
+    "lng": -87.929417910976,
     "tags": [
       "food pantry",
       "walk-in"

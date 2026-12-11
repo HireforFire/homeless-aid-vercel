@@ -38,6 +38,25 @@
     "lastUpdated": "2026-04-21"
   },
   {
+    "id": "fa-397",
+    "name": "Second Harvest Food Bank Orange County",
+    "category": "Food",
+    "description": "Orange County",
+    "address": "8014 Marine Way",
+    "city": "Irvine",
+    "state": "CA",
+    "zip": "92618",
+    "phone": "(949) 653-2900",
+    "hours": "",
+    "lat": 33.6711,
+    "lng": -117.8411,
+    "tags": [
+      "food bank",
+      "walk-in"
+    ],
+    "lastUpdated": "2025-12-02"
+  },
+  {
     "id": "fa-220199",
     "name": "Guru Nanak Food Pantry",
     "category": "Food",
@@ -93,25 +112,6 @@
       "walk-in"
     ],
     "lastUpdated": "2026-04-23"
-  },
-  {
-    "id": "fa-397",
-    "name": "Second Harvest Food Bank Orange County",
-    "category": "Food",
-    "description": "Orange County",
-    "address": "8014 Marine Way",
-    "city": "Irvine",
-    "state": "CA",
-    "zip": "92618",
-    "phone": "(949) 653-2900",
-    "hours": "",
-    "lat": 33.6711,
-    "lng": -117.8411,
-    "tags": [
-      "food bank",
-      "walk-in"
-    ],
-    "lastUpdated": "2025-12-02"
   },
   {
     "id": "fa-192525",

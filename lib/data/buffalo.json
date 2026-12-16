@@ -1,24 +1,5 @@
 [
   {
-    "id": "fa-10689",
-    "name": "Buffalo Community Fridge",
-    "category": "Food",
-    "description": "Free food pantry providing food assistance. Open to all.",
-    "address": "257 East Ferry Street",
-    "city": "Buffalo",
-    "state": "NY",
-    "zip": "14208",
-    "phone": "(610) 457-3859",
-    "hours": "",
-    "lat": 42.9146,
-    "lng": -78.85146,
-    "tags": [
-      "food pantry",
-      "walk-in"
-    ],
-    "lastUpdated": "2026-12-09"
-  },
-  {
     "id": "fa-223759",
     "name": "First Shiloh Food Pantry",
     "category": "Food",
@@ -93,6 +74,25 @@
       "walk-in"
     ],
     "lastUpdated": "2026-01-08"
+  },
+  {
+    "id": "fa-10689",
+    "name": "Buffalo Community Fridge",
+    "category": "Food",
+    "description": "Free food pantry providing food assistance. Open to all.",
+    "address": "257 East Ferry Street",
+    "city": "Buffalo",
+    "state": "NY",
+    "zip": "14208",
+    "phone": "(610) 457-3859",
+    "hours": "",
+    "lat": 42.9146,
+    "lng": -78.85146,
+    "tags": [
+      "food pantry",
+      "walk-in"
+    ],
+    "lastUpdated": "2026-12-09"
   },
   {
     "id": "fa-192203",

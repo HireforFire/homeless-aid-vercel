@@ -133,25 +133,6 @@
     "lastUpdated": "2026-04-21"
   },
   {
-    "id": "fa-174797",
-    "name": "Shepherd's Pantry - Shepherd of Life Ministry Offices",
-    "category": "Food",
-    "description": "Shepherd's Pantry is located in the Shepherd of Life Ministry Offices Building at the corner of E. Lamar Blvd and Madison Dr. Patrons enter through the doors on the west side of the building. Features air conditioning.",
-    "address": "715 E Lamar Blvd",
-    "city": "Arlington",
-    "state": "TX",
-    "zip": "76011",
-    "phone": "(817) 460-0631",
-    "hours": "",
-    "lat": 32.7653564,
-    "lng": -97.1007874,
-    "tags": [
-      "food pantry",
-      "walk-in"
-    ],
-    "lastUpdated": "2026-04-21"
-  },
-  {
     "id": "fa-172228",
     "name": "Iglesia Cafe Mobile - 2200 E Park Row Dr",
     "category": "Food",
@@ -166,6 +147,25 @@
     "lng": -97.07089,
     "tags": [
       "mobile pantry",
+      "walk-in"
+    ],
+    "lastUpdated": "2026-04-21"
+  },
+  {
+    "id": "fa-174797",
+    "name": "Shepherd's Pantry - Shepherd of Life Ministry Offices",
+    "category": "Food",
+    "description": "Shepherd's Pantry is located in the Shepherd of Life Ministry Offices Building at the corner of E. Lamar Blvd and Madison Dr. Patrons enter through the doors on the west side of the building. Features air conditioning.",
+    "address": "715 E Lamar Blvd",
+    "city": "Arlington",
+    "state": "TX",
+    "zip": "76011",
+    "phone": "(817) 460-0631",
+    "hours": "",
+    "lat": 32.7653564,
+    "lng": -97.1007874,
+    "tags": [
+      "food pantry",
       "walk-in"
     ],
     "lastUpdated": "2026-04-21"

@@ -95,20 +95,20 @@
     "lastUpdated": "2026-05-10"
   },
   {
-    "id": "fa-181005",
-    "name": "SETN Project Access",
+    "id": "fa-210872",
+    "name": "Chattanooga Community of Christ",
     "category": "Food",
-    "description": "Food distribution location operated by SETN Project Access in partnership with Chattanooga Area Food Bank.",
-    "address": "1917 E 3rd St",
+    "description": "Food assistance distribution location",
+    "address": "1512 Old Ringgold Rd.",
     "city": "Chattanooga",
     "state": "TN",
     "zip": "37404",
     "phone": "",
     "hours": "",
-    "lat": 35.0407813,
-    "lng": -85.2709522,
+    "lat": 35.0208977,
+    "lng": -85.2680636,
     "tags": [
-      "food bank",
+      "food pantry",
       "walk-in"
     ],
     "lastUpdated": "2026-04-21"
@@ -133,37 +133,18 @@
     "lastUpdated": "2026-04-21"
   },
   {
-    "id": "fa-210872",
-    "name": "Chattanooga Community of Christ",
+    "id": "fa-181005",
+    "name": "SETN Project Access",
     "category": "Food",
-    "description": "Food assistance distribution location",
-    "address": "1512 Old Ringgold Rd.",
+    "description": "Food distribution location operated by SETN Project Access in partnership with Chattanooga Area Food Bank.",
+    "address": "1917 E 3rd St",
     "city": "Chattanooga",
     "state": "TN",
     "zip": "37404",
     "phone": "",
     "hours": "",
-    "lat": 35.0208977,
-    "lng": -85.2680636,
-    "tags": [
-      "food pantry",
-      "walk-in"
-    ],
-    "lastUpdated": "2026-04-21"
-  },
-  {
-    "id": "fa-181077",
-    "name": "Metropolitan Ministries",
-    "category": "Food",
-    "description": "Main food bank location providing food bank vouchers.",
-    "address": "1112 McCallie Avenue",
-    "city": "Chattanooga",
-    "state": "TN",
-    "zip": "37404",
-    "phone": "",
-    "hours": "",
-    "lat": 35.0392677,
-    "lng": -85.2845387,
+    "lat": 35.0407813,
+    "lng": -85.2709522,
     "tags": [
       "food bank",
       "walk-in"
@@ -223,6 +204,25 @@
     "lng": -85.2706798,
     "tags": [
       "mobile pantry",
+      "walk-in"
+    ],
+    "lastUpdated": "2026-04-21"
+  },
+  {
+    "id": "fa-206365",
+    "name": "East Ridge UMC",
+    "category": "Food",
+    "description": "East Ridge United Methodist Church food distribution location",
+    "address": "400 Glenwood Dr.",
+    "city": "Chattanooga",
+    "state": "TN",
+    "zip": "37404",
+    "phone": "",
+    "hours": "",
+    "lat": 35.0369403,
+    "lng": -85.2605646,
+    "tags": [
+      "food pantry",
       "walk-in"
     ],
     "lastUpdated": "2026-04-21"

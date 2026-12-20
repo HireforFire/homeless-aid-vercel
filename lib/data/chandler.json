@@ -133,25 +133,6 @@
     "lastUpdated": "2026-04-21"
   },
   {
-    "id": "fa-222662",
-    "name": "cornerstone",
-    "category": "Food",
-    "description": "Free food pantry providing food assistance. Open to all.",
-    "address": "1595 so alma school rd",
-    "city": "Chandler",
-    "state": "AZ",
-    "zip": "85286",
-    "phone": "(480) 570-2493",
-    "hours": "",
-    "lat": 33.2834206,
-    "lng": -111.8574219,
-    "tags": [
-      "food pantry",
-      "walk-in"
-    ],
-    "lastUpdated": "2026-04-23"
-  },
-  {
     "id": "fa-223587",
     "name": "Matthews Crossing",
     "category": "Food",
@@ -164,6 +145,25 @@
     "hours": "",
     "lat": 33.3269768,
     "lng": -111.8424911,
+    "tags": [
+      "food pantry",
+      "walk-in"
+    ],
+    "lastUpdated": "2026-04-23"
+  },
+  {
+    "id": "fa-222662",
+    "name": "cornerstone",
+    "category": "Food",
+    "description": "Free food pantry providing food assistance. Open to all.",
+    "address": "1595 so alma school rd",
+    "city": "Chandler",
+    "state": "AZ",
+    "zip": "85286",
+    "phone": "(480) 570-2493",
+    "hours": "",
+    "lat": 33.2834206,
+    "lng": -111.8574219,
     "tags": [
       "food pantry",
       "walk-in"

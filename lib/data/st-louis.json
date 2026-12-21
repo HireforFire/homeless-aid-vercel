@@ -76,25 +76,6 @@
     "lastUpdated": "2026-01-18"
   },
   {
-    "id": "fa-173588",
-    "name": "Pcac-St Louis",
-    "category": "Food",
-    "description": "Food pantry location",
-    "address": "4236 Lindell Blvd.",
-    "city": "St Louis",
-    "state": "MO",
-    "zip": "63108",
-    "phone": "(314) 862-6270",
-    "hours": "",
-    "lat": 38.6401833,
-    "lng": -90.2497564,
-    "tags": [
-      "food pantry",
-      "walk-in"
-    ],
-    "lastUpdated": "2026-04-21"
-  },
-  {
     "id": "fa-576404",
     "name": "St. Nicholas Church",
     "category": "Food",
@@ -145,6 +126,25 @@
     "hours": "",
     "lat": 38.6395383,
     "lng": -90.2041326,
+    "tags": [
+      "food pantry",
+      "walk-in"
+    ],
+    "lastUpdated": "2026-04-21"
+  },
+  {
+    "id": "fa-173588",
+    "name": "Pcac-St Louis",
+    "category": "Food",
+    "description": "Food pantry location",
+    "address": "4236 Lindell Blvd.",
+    "city": "St Louis",
+    "state": "MO",
+    "zip": "63108",
+    "phone": "(314) 862-6270",
+    "hours": "",
+    "lat": 38.6401833,
+    "lng": -90.2497564,
     "tags": [
       "food pantry",
       "walk-in"

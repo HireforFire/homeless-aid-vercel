@@ -19,6 +19,25 @@
     "lastUpdated": "2025-12-02"
   },
   {
+    "id": "fa-3976",
+    "name": "St Petersburg Free Clinic",
+    "category": "Food",
+    "description": "Free food pantry providing food assistance. Open to all.",
+    "address": "863 3rd Avenue North",
+    "city": "Saint Petersburg",
+    "state": "FL",
+    "zip": "33701",
+    "phone": "(727) 327-0333",
+    "hours": "",
+    "lat": 27.7705,
+    "lng": -82.63566,
+    "tags": [
+      "food pantry",
+      "walk-in"
+    ],
+    "lastUpdated": "2026-01-18"
+  },
+  {
     "id": "fa-218867",
     "name": "The Salvation Army - 14Th Ave S",
     "category": "Food",
@@ -55,25 +74,6 @@
       "walk-in"
     ],
     "lastUpdated": "2026-04-23"
-  },
-  {
-    "id": "fa-3976",
-    "name": "St Petersburg Free Clinic",
-    "category": "Food",
-    "description": "Free food pantry providing food assistance. Open to all.",
-    "address": "863 3rd Avenue North",
-    "city": "Saint Petersburg",
-    "state": "FL",
-    "zip": "33701",
-    "phone": "(727) 327-0333",
-    "hours": "",
-    "lat": 27.7705,
-    "lng": -82.63566,
-    "tags": [
-      "food pantry",
-      "walk-in"
-    ],
-    "lastUpdated": "2026-01-18"
   },
   {
     "id": "fa-180170",

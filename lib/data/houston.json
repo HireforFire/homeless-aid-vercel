@@ -152,6 +152,25 @@
     "lastUpdated": "2026-04-21"
   },
   {
+    "id": "fa-41",
+    "name": "Second Mile Mission Center",
+    "category": "Food",
+    "description": "Photo ID required",
+    "address": "3203 W Dallas St",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77019",
+    "phone": "(713) 520-8226",
+    "hours": "",
+    "lat": 29.7533,
+    "lng": -95.4083,
+    "tags": [
+      "food pantry",
+      "walk-in"
+    ],
+    "lastUpdated": "2025-12-02"
+  },
+  {
     "id": "fa-173051",
     "name": "Christian Hope Baptist Church",
     "category": "Food",
@@ -204,25 +223,6 @@
     "lng": -95.3283,
     "tags": [
       "food pantry",
-      "walk-in"
-    ],
-    "lastUpdated": "2025-12-02"
-  },
-  {
-    "id": "fa-48",
-    "name": "Salvation Army - Reed Settoon Center",
-    "category": "Food",
-    "description": "Open to all",
-    "address": "1603 McGowen St",
-    "city": "Houston",
-    "state": "TX",
-    "zip": "77004",
-    "phone": "(713) 752-0677",
-    "hours": "",
-    "lat": 29.7383,
-    "lng": -95.3783,
-    "tags": [
-      "soup kitchen",
       "walk-in"
     ],
     "lastUpdated": "2025-12-02"
